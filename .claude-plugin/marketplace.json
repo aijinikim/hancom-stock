@@ -1,0 +1,21 @@
+{
+  "name": "hancom-stock",
+  "owner": {
+    "name": "aijinikim",
+    "email": "jet@keybayone.top"
+  },
+  "description": "aijinikim의 Claude Code 플러그인 마켓플레이스",
+  "plugins": [
+    {
+      "name": "korea-stock-brief",
+      "source": "./korea-stock-brief-plugin",
+      "description": "전날 코스피·코스닥·나스닥 요약을 교차 검증해 카카오톡 '나에게 보내기'로 전송",
+      "version": "1.0.1",
+      "author": {
+        "name": "aijinikim"
+      },
+      "category": "productivity",
+      "tags": ["stock", "kospi", "kosdaq", "nasdaq", "kakaotalk", "korea"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "korea-stock-brief",
+  "version": "1.0.1",
+  "displayName": "한국 증시 브리핑 (Korea Stock Brief)",
+  "description": "전날(직전 거래일) 코스피·코스닥·나스닥 지수를 kr.investing.com에서 수집하고 신뢰성을 교차 검증한 뒤, 항목별로 줄바꿈된 요약을 카카오톡 '나에게 보내기'로 전송합니다.",
+  "author": {
+    "name": "aijinikim",
+    "email": "jet@keybayone.top"
+  },
+  "license": "MIT",
+  "keywords": ["stock", "kospi", "kosdaq", "nasdaq", "kakaotalk", "korea", "brief", "증시", "카카오톡"]
+}
